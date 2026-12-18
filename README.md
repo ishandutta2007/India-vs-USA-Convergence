@@ -4,6 +4,8 @@
 
 *Data for 2001–2025 reflects [World Bank](https://worldbank.org) actuals; 2026 reflects [IMF World Economic Outlook (October 2026)](https://imf.org) projections. U.S. Nominal and U.S. PPP per capita values are identical because the U.S. dollar is the base currency for international dollars.*
 
+![USA vs. India GDP per Capita Ratio (2001–2026)](assets/gdp_per_capita_ratio.png)
+
 | Year | USA GDP per Capita (USD / Intl. $) | India Nominal (USD) | India PPP (Intl. $) | Nominal Ratio (US : India) | PPP Ratio (US : India) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **2001** | $37,134 | $450 | 2,136 | **82.5x** | **17.4x** |
