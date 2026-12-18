@@ -87,6 +87,9 @@ def plot_series(
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
     ax.set_xticks(range(years[0], years[-1] + 1, 5))
+    ax.tick_params(axis="x", rotation=45)
+    for label in ax.get_xticklabels():
+        label.set_ha("right")
     ax.legend(frameon=False, fontsize=8.5, loc="upper right")
 
 
