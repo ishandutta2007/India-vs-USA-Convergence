@@ -64,25 +64,19 @@ def plot_series(
         label="IMF Proj. (2026)",
     )
 
-    # Annotate start and end values
-    ax.annotate(
-        f"{values[0]:.1f}x",
-        xy=(years[0], values[0]),
-        xytext=(6, 6),
-        textcoords="offset points",
-        fontsize=9,
-        fontweight="bold",
-        color=color,
-    )
-    ax.annotate(
-        f"{values[-1]:.1f}x",
-        xy=(years[-1], values[-1]),
-        xytext=(-28, 8),
-        textcoords="offset points",
-        fontsize=9,
-        fontweight="bold",
-        color=color,
-    )
+    # Annotate all plotted points with alternating vertical offsets to reduce overlap
+    for idx, (year, val) in enumerate(zip(years, values)):
+        y_offset = 6 if idx % 2 == 0 else -11
+        ax.annotate(
+            f"{val:.1f}x",
+            xy=(year, val),
+            xytext=(0, y_offset),
+            textcoords="offset points",
+            ha="center",
+            fontsize=6.5,
+            fontweight="bold",
+            color=color,
+        )
 
     ax.set_title(title, fontsize=12, fontweight="bold", pad=10)
     ax.set_xlabel("Year", fontsize=10)
@@ -102,7 +96,7 @@ def main() -> None:
 
     years, nominal_ratios, ppp_ratios = parse_readme_table(readme_path)
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 4.8), dpi=200)
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 5.2), dpi=200)
     fig.suptitle(
         "USA vs. India GDP per Capita Ratio (2001–2026)",
         fontsize=14,
