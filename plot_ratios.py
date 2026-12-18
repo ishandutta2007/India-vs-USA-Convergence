@@ -36,47 +36,49 @@ def plot_series(
     color: str,
     ylabel: str,
 ) -> None:
-    """Plot a ratio series with 2026 projection styled distinctly."""
-    actual_years = years[:-1]
-    actual_vals = values[:-1]
-    proj_years = years[-2:]
-    proj_vals = values[-2:]
+    """Plot a ratio series with 2026–2050 projections styled as dashed lines."""
+    split_idx = years.index(2025) if 2025 in years else len(years) - 1
+    actual_years = years[: split_idx + 1]
+    actual_vals = values[: split_idx + 1]
+    proj_years = years[split_idx:]
+    proj_vals = values[split_idx:]
 
     ax.plot(
         actual_years,
         actual_vals,
         color=color,
-        linewidth=2.4,
+        linewidth=2.2,
         marker="o",
-        markersize=4.5,
+        markersize=4,
         label="Actual (2001–2025)",
     )
     ax.plot(
         proj_years,
         proj_vals,
         color=color,
-        linewidth=2.4,
+        linewidth=2.2,
         linestyle="--",
         marker="o",
-        markersize=5.5,
+        markersize=4,
         markerfacecolor="white",
-        markeredgewidth=2,
-        label="IMF Proj. (2026)",
+        markeredgewidth=1.5,
+        label="Projected (2026–2050)",
     )
 
-    # Annotate all plotted points with alternating vertical offsets to reduce overlap
+    # Annotate key milestone years (start and every 5 years) to keep 50-year chart clean
     for idx, (year, val) in enumerate(zip(years, values)):
-        y_offset = 6 if idx % 2 == 0 else -11
-        ax.annotate(
-            f"{val:.1f}x",
-            xy=(year, val),
-            xytext=(0, y_offset),
-            textcoords="offset points",
-            ha="center",
-            fontsize=6.5,
-            fontweight="bold",
-            color=color,
-        )
+        if year == years[0] or year % 5 == 0:
+            y_offset = 7 if idx % 2 == 0 else -12
+            ax.annotate(
+                f"{val:.1f}x",
+                xy=(year, val),
+                xytext=(0, y_offset),
+                textcoords="offset points",
+                ha="center",
+                fontsize=7.5,
+                fontweight="bold",
+                color=color,
+            )
 
     ax.set_title(title, fontsize=12, fontweight="bold", pad=10)
     ax.set_xlabel("Year", fontsize=10)
@@ -98,7 +100,7 @@ def main() -> None:
 
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 5.2), dpi=200)
     fig.suptitle(
-        "USA vs. India GDP per Capita Ratio (2001–2026)",
+        "USA vs. India GDP per Capita Ratio (2001–2050)",
         fontsize=14,
         fontweight="bold",
         y=0.98,
@@ -123,6 +125,7 @@ def main() -> None:
 
     fig.tight_layout(rect=[0, 0, 1, 0.93])
     fig.savefig(output_path, bbox_inches="tight")
+    plt.show()
     plt.close(fig)
     print(f"Saved plot to {output_path}")
 

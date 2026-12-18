@@ -1,8 +1,8 @@
 # India-vs-USA-Convergence
 
-### 25-Year USA vs. India GDP per Capita Ratio (2001–2026)
+### 50-Year USA vs. India GDP per Capita Ratio (2001–2050)
 
-*Data for 2001–2025 reflects [World Bank](https://worldbank.org) actuals; 2026 reflects [IMF World Economic Outlook (October 2026)](https://imf.org) projections. U.S. Nominal and U.S. PPP per capita values are identical because the U.S. dollar is the base currency for international dollars.*
+*Data for 2001–2025 reflects [World Bank](https://worldbank.org) actuals; 2026 reflects [IMF World Economic Outlook (October 2026)](https://imf.org) projections; 2027–2050 are extrapolated using 2001–2026 historical CAGRs (USA: 3.84%, India Nominal: 7.51%, India PPP: 7.49%). U.S. Nominal and U.S. PPP per capita values are identical because the U.S. dollar is the base currency for international dollars.*
 
 ![USA vs. India GDP per Capita Ratio (2001–2026)](assets/gdp_per_capita_ratio.png)
 
@@ -34,5 +34,29 @@
 | **2024** | $86,170 | $2,592 | 10,719 | **33.2x** | **8.0x** |
 | **2025** | $90,027 | $2,702 | 11,748 | **33.3x** | **7.7x** |
 | **2026** *(proj.)* | $95,212 | $2,750 | 12,998 | **34.6x** | **7.3x** |
+| **2027** *(proj.)* | $98,866 | $2,956 | 13,972 | **33.4x** | **7.1x** |
+| **2028** *(proj.)* | $102,661 | $3,179 | 15,018 | **32.3x** | **6.8x** |
+| **2029** *(proj.)* | $106,601 | $3,417 | 16,143 | **31.2x** | **6.6x** |
+| **2030** *(proj.)* | $110,693 | $3,674 | 17,352 | **30.1x** | **6.4x** |
+| **2031** *(proj.)* | $114,941 | $3,950 | 18,652 | **29.1x** | **6.2x** |
+| **2032** *(proj.)* | $119,353 | $4,246 | 20,049 | **28.1x** | **6.0x** |
+| **2033** *(proj.)* | $123,934 | $4,565 | 21,551 | **27.1x** | **5.8x** |
+| **2034** *(proj.)* | $128,690 | $4,908 | 23,166 | **26.2x** | **5.6x** |
+| **2035** *(proj.)* | $133,630 | $5,276 | 24,901 | **25.3x** | **5.4x** |
+| **2036** *(proj.)* | $138,759 | $5,673 | 26,766 | **24.5x** | **5.2x** |
+| **2037** *(proj.)* | $144,084 | $6,099 | 28,771 | **23.6x** | **5.0x** |
+| **2038** *(proj.)* | $149,614 | $6,556 | 30,926 | **22.8x** | **4.8x** |
+| **2039** *(proj.)* | $155,357 | $7,049 | 33,243 | **22.0x** | **4.7x** |
+| **2040** *(proj.)* | $161,319 | $7,578 | 35,733 | **21.3x** | **4.5x** |
+| **2041** *(proj.)* | $167,511 | $8,147 | 38,410 | **20.6x** | **4.4x** |
+| **2042** *(proj.)* | $173,940 | $8,759 | 41,287 | **19.9x** | **4.2x** |
+| **2043** *(proj.)* | $180,616 | $9,417 | 44,380 | **19.2x** | **4.1x** |
+| **2044** *(proj.)* | $187,549 | $10,124 | 47,704 | **18.5x** | **3.9x** |
+| **2045** *(proj.)* | $194,747 | $10,884 | 51,277 | **17.9x** | **3.8x** |
+| **2046** *(proj.)* | $202,222 | $11,701 | 55,118 | **17.3x** | **3.7x** |
+| **2047** *(proj.)* | $209,983 | $12,580 | 59,247 | **16.7x** | **3.5x** |
+| **2048** *(proj.)* | $218,043 | $13,524 | 63,685 | **16.1x** | **3.4x** |
+| **2049** *(proj.)* | $226,411 | $14,540 | 68,456 | **15.6x** | **3.3x** |
+| **2050** *(proj.)* | $235,101 | $15,632 | 73,584 | **15.0x** | **3.2x** |
 
 
