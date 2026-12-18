@@ -65,10 +65,10 @@ def plot_series(
         label="Projected (2026–2050)",
     )
 
-    # Annotate key milestone years (start and every 5 years) to keep 50-year chart clean
+    # Annotate key milestone years (start and every 3 years) to keep 50-year chart clean
     for idx, (year, val) in enumerate(zip(years, values)):
-        if year == years[0] or year % 5 == 0:
-            y_offset = 7 if idx % 2 == 0 else -12
+        if year == years[0] or year % 3 == 0:
+            y_offset = 7 if idx % 2 != 0 else -12
             ax.annotate(
                 f"{val:.1f}x",
                 xy=(year, val),
@@ -81,13 +81,13 @@ def plot_series(
             )
 
     ax.set_title(title, fontsize=12, fontweight="bold", pad=10)
-    ax.set_xlabel("Year", fontsize=10)
+    ax.set_xlabel("Year", fontsize=8)
     ax.set_ylabel(ylabel, fontsize=10)
     ax.grid(True, linestyle=":", alpha=0.6)
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
-    ax.set_xticks(range(years[0], years[-1] + 1, 5))
-    ax.tick_params(axis="x", rotation=45)
+    ax.set_xticks(range(years[0], years[-1] + 1, 3))
+    ax.tick_params(axis="x", rotation=55)
     for label in ax.get_xticklabels():
         label.set_ha("right")
     ax.legend(frameon=False, fontsize=8.5, loc="upper right")
